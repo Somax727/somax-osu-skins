@@ -89,7 +89,7 @@ Here you can find the skins I use while playing osu! and streaming.
 ### [NEW GAME!]-v2
 
 <!-- Skin preview -->
-![Preview [NEW GAME!]-v2](images/NEW GAME-V2.jpg)
+![Preview [NEW GAME!]-v2](images/NEW-GAME-V2.jpg)
 
 **Download:** [-[NEW GAME!]-v2(.osk)](https://drive.google.com/uc?export=download&id=18kJHbszWUGSM4rvTTi6GjaUXfF6BtK4p)
 
@@ -137,7 +137,7 @@ Here you can find the skins I use while playing osu! and streaming.
 ### Aristia(Edit) + mReKk(White 2)
 
 <!-- Skin preview -->
-![Preview Aristia(Edit) + mReKk(White 2)](images/Aristia-Edit-mReKk-White 2.jpg)
+![Preview Aristia(Edit) + mReKk(White 2)](images/Aristia-Edit-mReKk-White-2.jpg)
 
 **Download:** [-Aristia(Edit) + mReKk(White 2)(.osk)](https://drive.google.com/uc?export=download&id=120JDOFcMKuToknfErrhClKIfdMYsuZHH)
 
@@ -256,7 +256,7 @@ Here you can find the skins I use while playing osu! and streaming.
 ### -Rafis 2018-03-26 HDDT AI Upscale
 
 <!-- Skin preview -->
-![Preview -Rafis 2018-03-26 HDDT AI Upscale](images/-Rafis-2018-03-26-HDDT-AI-Upscale.jpg)
+![Preview -Rafis 2018-03-26 HDDT AI Upscale](images/Rafis-2018-03-26-HDDT-AI-Upscale.jpg)
 
 **Download:** [-Rafis 2018-03-26 HDDT AI Upscale(.osk)](https://drive.google.com/uc?export=download&id=1l3lJNeuSxJZKLHg1mGrVBHaQC0LtRKlF)
 ---
@@ -287,7 +287,7 @@ Here you can find the skins I use while playing osu! and streaming.
 ### -Rafis TS (hirata edit)
 
 <!-- Skin preview -->
-![Preview -Rafis TS (hirata edit)](images/-Rafis-TS-hirata-edit.jpg)
+![Preview -Rafis TS (hirata edit)](images/Rafis-TS-hirata-edit.jpg)
 
 **Download:** [-Rafis TS (hirata edit)(.osk)](https://drive.google.com/uc?export=download&id=1FRGLa0VhpokVmETEK3jW1M0NmZ4vgIZE)
 
@@ -310,7 +310,7 @@ Here you can find the skins I use while playing osu! and streaming.
 ### -Vaxei 2023
 
 <!-- Skin preview -->
-![Preview -Vaxei 2023](images/-Vaxei-2023.jpg)
+![Preview -Vaxei 2023](images/Vaxei-2023.jpg)
 
 **Download:** [-Vaxei 2023(.osk)](https://drive.google.com/uc?export=download&id=1qmt5NPRvmAB8YazYZRKDLGk4XyshV9Ra)
 
