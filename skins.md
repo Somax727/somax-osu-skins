@@ -9,7 +9,7 @@ Here you can find the skins I use while playing osu! and streaming.
 
 ### maika (remake)
 <!-- Skin preview -->
-![Preview maika (remake)](images/#Angelsim.jpg)
+![Preview maika (remake)](images/maika-remake.jpg)
 
 **Download:** [-maika (remake)(.osk)](https://drive.google.com/uc?export=download&id=1rUm4rCYcuJd8AFN46dPz44LP4HjQLjOt)
 
@@ -17,7 +17,7 @@ Here you can find the skins I use while playing osu! and streaming.
 ### Mrekk (2.0)«NM»
 
 <!-- Skin preview -->
-![Preview Mrekk (2.0)«NM»](images/Mrekk (2.0)«NM».jpg)
+![Preview Mrekk (2.0)«NM»](images/Mrekk-2.0-NM.jpg)
 
 **Download:** [-Mrekk (2.0)«NM»(.osk)](https://drive.google.com/uc?export=download&id=1fz7vuQHEunIYeiChAfRHUQznzrbDvvJd)
 
@@ -25,7 +25,7 @@ Here you can find the skins I use while playing osu! and streaming.
 ### re;owoTuna v1.0『DT』
 
 <!-- Skin preview -->
-![Preview re;owoTuna v1.0『DT』](images/re;owoTuna v1.0『DT』.jpg)
+![Preview re;owoTuna v1.0『DT』](images/re-owoTuna-v1.0-DT.jpg)
 
 **Download:** [-re;owoTuna v1.0『DT』(.osk)](https://drive.google.com/uc?export=download&id=1FUu5KlkPI3qsO5GffbwGrXQJfwxIyQuf)
 
@@ -33,7 +33,7 @@ Here you can find the skins I use while playing osu! and streaming.
 ### re;owoTuna v1.1『Selyu』
 
 <!-- Skin preview -->
-![Preview re;owoTuna v1.1『Selyu』](images/re;owoTuna v1.1『Selyu』.jpg)
+![Preview re;owoTuna v1.1『Selyu』](images/re-owoTuna-v1.1-Selyu.jpg)
 
 **Download:** [-re;owoTuna v1.1『Selyu』(.osk)](https://drive.google.com/uc?export=download&id=1PVhNdBWM4Hik9JsOdkUz9wDU0fmw5Dtr)
 
@@ -41,7 +41,7 @@ Here you can find the skins I use while playing osu! and streaming.
 ### 『Kaoshii』 学☆王 -THE ROYAL SEVEN STARS-(NM)
 
 <!-- Skin preview -->
-![Preview『Kaoshii』 学☆王 -THE ROYAL SEVEN STARS-(NM)](images/『Kaoshii』 学☆王 -THE ROYAL SEVEN STARS-(NM).jpg)
+![Preview『Kaoshii』 学☆王 -THE ROYAL SEVEN STARS-(NM)](images/Kaoshii-THE ROYAL SEVEN STARS-NM.jpg)
 
 **Download:** [-『Kaoshii』 学☆王 -THE ROYAL SEVEN STARS-(NM)(.osk)](https://drive.google.com/uc?export=download&id=1rF-BmoHvmHI3T0Zfm0LtZL7S04TgQV5S)
 
@@ -49,7 +49,7 @@ Here you can find the skins I use while playing osu! and streaming.
 ### [AK] Nilou (Nomod)
 
 <!-- Skin preview -->
-![Preview [AK] Nilou (Nomod)](images/[AK] Nilou (Nomod).jpg)
+![Preview [AK] Nilou (Nomod)](images/AK-Nilou-Nomod.jpg)
 
 **Download:** [-[AK] Nilou (Nomod)(.osk)](https://drive.google.com/uc?export=download&id=1SDHLhccZPgSDthR_y9bOPx2g2tUTLAwd)
 
@@ -57,7 +57,7 @@ Here you can find the skins I use while playing osu! and streaming.
 ### clacked rafis_ninerik
 
 <!-- Skin preview -->
-![Preview clacked rafis_ninerik](images/clacked rafis_ninerik.jpg)
+![Preview clacked rafis_ninerik](images/clacked-rafis-ninerik.jpg)
 
 **Download:** [-clacked rafis_ninerik(.osk)](https://drive.google.com/uc?export=download&id=1q8HOB-09K4mt0WYycmloUQgCZgQrtvUx)
 
@@ -65,7 +65,7 @@ Here you can find the skins I use while playing osu! and streaming.
 ### Seoul v10
 
 <!-- Skin preview -->
-![Preview Seoul v10](images/Seoul v10.jpg)
+![Preview Seoul v10](images/Seoul-v10.jpg)
 
 **Download:** [-Seoul v10(.osk)](https://drive.google.com/uc?export=download&id=1Fou4qvPj2eAV200X-hq0CkF7CPFM8S1F)
 
@@ -73,7 +73,7 @@ Here you can find the skins I use while playing osu! and streaming.
 ### #Angelsim
 
 <!-- Skin preview -->
-![Preview #Angelsim](images/#Angelsim.jpg)
+![Preview #Angelsim](images/Angelsim.jpg)
 
 **Download:** [-#Angelsim(.osk)](https://drive.google.com/uc?export=download&id=1XO6w7jG0uwGxqKQJGXTBMCukm0gWe5Hr)
 
@@ -81,7 +81,7 @@ Here you can find the skins I use while playing osu! and streaming.
 ### #tlqkf
 
 <!-- Skin preview -->
-![Preview #tlqkf](images/#tlqkf.jpg)
+![Preview #tlqkf](images/tlqkf.jpg)
 
 **Download:** [-#tlqkf(.osk)](https://drive.google.com/uc?export=download&id=1Hp4MaxwecbEiNUco4l3KkbSWD7OykKK2)
 
@@ -89,7 +89,7 @@ Here you can find the skins I use while playing osu! and streaming.
 ### [NEW GAME!]-v2
 
 <!-- Skin preview -->
-![Preview [NEW GAME!]-v2](images/[NEW GAME!]-v2.jpg)
+![Preview [NEW GAME!]-v2](images/NEW GAME-V2.jpg)
 
 **Download:** [-[NEW GAME!]-v2(.osk)](https://drive.google.com/uc?export=download&id=18kJHbszWUGSM4rvTTi6GjaUXfF6BtK4p)
 
@@ -97,7 +97,7 @@ Here you can find the skins I use while playing osu! and streaming.
 ### adidas emo 2.28
 
 <!-- Skin preview -->
-![Preview adidas emo 2.28](images/adidas emo 2.28.jpg)
+![Preview adidas emo 2.28](images/adidas-emo-2.28.jpg)
 
 **Download:** [-adidas emo 2.28(.osk)](https://drive.google.com/uc?export=download&id=1Wr9V9W3ZkpQFz5f0Oxd4uuSivyDSOsiK)
 
@@ -105,7 +105,7 @@ Here you can find the skins I use while playing osu! and streaming.
 ### adidas yellow
 
 <!-- Skin preview -->
-![Preview adidas yellow](images/adidas yellow.jpg)
+![Preview adidas yellow](images/adidas-yellow.jpg)
 
 **Download:** [-adidas yellow(.osk)](https://drive.google.com/uc?export=download&id=1uxDCUQ8xQtZswbKtGWLlfDBDN2UGazsy)
 
@@ -113,7 +113,7 @@ Here you can find the skins I use while playing osu! and streaming.
 ### aristia frieren edit
 
 <!-- Skin preview -->
-![Preview aristia frieren edit](images/aristia frieren edit.jpg)
+![Preview aristia frieren edit](images/aristia-frieren-edit.jpg)
 
 **Download:** [-aristia frieren edit(.osk)](https://drive.google.com/uc?export=download&id=1LzrATJLVggWDEFLb8LBiQ7QgyDxr80SH)
 
@@ -121,7 +121,7 @@ Here you can find the skins I use while playing osu! and streaming.
 ### Aristia rgby
 
 <!-- Skin preview -->
-![Preview Aristia rgby](images/Aristia rgby.jpg)
+![Preview Aristia rgby](images/Aristia-rgby.jpg)
 
 **Download:** [-Aristia rgby(.osk)](https://drive.google.com/uc?export=download&id=1rWJ30sJDRkOcLCz3XIi6Xuv6TvpAFucaC)
 
@@ -129,7 +129,7 @@ Here you can find the skins I use while playing osu! and streaming.
 ### Aristia(Edit (Mistya)
 
 <!-- Skin preview -->
-![Preview Aristia(Edit (Mistya)](images/Aristia(Edit (Mistya).jpg)
+![Preview Aristia(Edit (Mistya)](images/Aristia-Edit-Mistya.jpg)
 
 **Download:** [-Aristia(Edit (Mistya))(.osk)](https://drive.google.com/uc?export=download&id=1vHRB0pVLWzvUhc7JNLzTtGyALyOr6hCL)
 
@@ -137,7 +137,7 @@ Here you can find the skins I use while playing osu! and streaming.
 ### Aristia(Edit) + mReKk(White 2)
 
 <!-- Skin preview -->
-![Preview Aristia(Edit) + mReKk(White 2)](images/Aristia(Edit) + mReKk(White 2).jpg)
+![Preview Aristia(Edit) + mReKk(White 2)](images/Aristia-Edit-mReKk-White 2.jpg)
 
 **Download:** [-Aristia(Edit) + mReKk(White 2)(.osk)](https://drive.google.com/uc?export=download&id=120JDOFcMKuToknfErrhClKIfdMYsuZHH)
 
@@ -145,7 +145,7 @@ Here you can find the skins I use while playing osu! and streaming.
 ### Aristia(Edit) + mReKk(Yellow)
 
 <!-- Skin preview -->
-![Preview Aristia(Edit) + mReKk(Yellow)](images/Aristia(Edit) + mReKk(Yellow).jpg)
+![Preview Aristia(Edit) + mReKk(Yellow)](images/Aristia-Edit-mReKk-Yellow.jpg)
 
 **Download:** [-Aristia(Edit) + mReKk(Yellow)(.osk)](https://drive.google.com/uc?export=download&id=1zYNeM8IpsFFgWmdtiVX0ViDPku7wKZ9a)
 
@@ -153,7 +153,7 @@ Here you can find the skins I use while playing osu! and streaming.
 ### Aristia(Edit)
 
 <!-- Skin preview -->
-![Preview Aristia(Edit)](images/Aristia(Edit).jpg)
+![Preview Aristia(Edit)](images/Aristia-Edit.jpg)
 
 **Download:** [-Aristia(Edit)(.osk)](https://drive.google.com/uc?export=download&id=1hwZO5zz6XhbX5HLjTwCbRiLtRvJ6T7y_)
 
@@ -161,7 +161,7 @@ Here you can find the skins I use while playing osu! and streaming.
 ### Aristia(Edit)+trail
 
 <!-- Skin preview -->
-![Preview Aristia(Edit)+trail](images/Aristia(Edit)+trail.jpg)
+![Preview Aristia(Edit)+trail](images/Aristia-Edit-trail.jpg)
 
 **Download:** [-Aristia(Edit)+trail(.osk)](https://drive.google.com/uc?export=download&id=1v2yxiN2Dp7_wmU_KoXi0lblBfpk1bejL)
 
@@ -177,7 +177,7 @@ Here you can find the skins I use while playing osu! and streaming.
 ### boshyman gn heat abnormal unspeakable makai ryuuseigun final mix
 
 <!-- Skin preview -->
-![Preview boshyman gn heat abnormal unspeakable makai ryuuseigun final mix](images/boshyman gn heat abnormal unspeakable makai ryuuseigun final mix.jpg)
+![Preview boshyman gn heat abnormal unspeakable makai ryuuseigun final mix](images/boshyman-gn-heat-abnormal-unspeakable-makai-ryuuseigun-final-mix.jpg)
 
 **Download:** [-boshyman gn heat abnormal unspeakable makai ryuuseigun final mix(.osk)](https://drive.google.com/uc?export=download&id=1-BE-GcoLCo2t2-kjdIqMTmE1BoHLD6ip)
 
@@ -185,7 +185,7 @@ Here you can find the skins I use while playing osu! and streaming.
 ### Cookiezi 22.x
 
 <!-- Skin preview -->
-![Preview Cookiezi 22.x](images/Cookiezi 22.x.jpg)
+![Preview Cookiezi 22.x](images/Cookiezi-22.x.jpg)
 
 **Download:** [-Cookiezi 22.x(.osk)](https://drive.google.com/uc?export=download&id=1d28bBpRm4MI_unwLW6LUDZ-wfJRxgmtl)
 
@@ -201,7 +201,7 @@ Here you can find the skins I use while playing osu! and streaming.
 ### Frieren intercambing edit
 
 <!-- Skin preview -->
-![Preview Frieren intercambing edit](images/Frieren intercambing edit.jpg)
+![Preview Frieren intercambing edit](images/Frieren-intercambing-edit.jpg)
 
 **Download:** [-Frieren intercambing edit(.osk)](https://drive.google.com/uc?export=download&id=1iEO__4q9MDSZ_vacPBUGyJla2VIF92up)
 
@@ -209,7 +209,7 @@ Here you can find the skins I use while playing osu! and streaming.
 ### Incandescent Cherry
 
 <!-- Skin preview -->
-![Preview Incandescent Cherry](images/Incandescent Cherry.jpg)
+![Preview Incandescent Cherry](images/Incandescent-Cherry.jpg)
 
 **Download:** [-Incandescent Cherry(.osk)](https://drive.google.com/uc?export=download&id=109L2gENRICca6lKfLbtrNDP03AponV6H)
 
@@ -225,7 +225,7 @@ Here you can find the skins I use while playing osu! and streaming.
 ### mizuki akiyama!
 
 <!-- Skin preview -->
-![Preview mizuki akiyama!](images/mizuki akiyama!.jpg)
+![Preview mizuki akiyama!](images/mizuki-akiyama!.jpg)
 
 **Download:** [-mizuki akiyama!(.osk)](https://drive.google.com/uc?export=download&id=1NiOBPacxdXpbPj-wvASnxGhHSkmpT2-v)
 
@@ -233,7 +233,7 @@ Here you can find the skins I use while playing osu! and streaming.
 ### monko bliss
 
 <!-- Skin preview -->
-![Preview monko bliss](images/monko bliss.jpg)
+![Preview monko bliss](images/monko-bliss.jpg)
 
 **Download:** [-monko bliss(.osk)](https://drive.google.com/uc?export=download&id=1PFp9gXTUOThBB8QpjdWaa8BeE3PVtiNU)
 
@@ -241,14 +241,14 @@ Here you can find the skins I use while playing osu! and streaming.
 ### NM - 1
 
 <!-- Skin preview -->
-![Preview NM - 1](images/NM - 1.jpg)
+![Preview NM - 1](images/NM-1.jpg)
 
 **Download:** [-NM - 1(.osk)](https://drive.google.com/uc?export=download&id=1hGz6NbFL2oFpvg_7wYz30rg38eKGCqoW)
 
 ---
 ### Rafis 2018-03-26 HDDT (404 cursor)
 <!-- Skin preview -->
-![Preview Rafis 2018-03-26 HDDT (404 cursor)](images/Rafis 2018-03-26 HDDT (404 cursor).jpg)
+![Preview Rafis 2018-03-26 HDDT (404 cursor)](images/Rafis-2018-03-26-HDDT-404-cursor.jpg)
 
 **Download:** [-Rafis 2018-03-26 HDDT (404 cursor)(.osk)](https://drive.google.com/uc?export=download&id=1pJqoAYj0z8-roThxqzqD_mbxYgH8FI-j)
 
@@ -256,14 +256,14 @@ Here you can find the skins I use while playing osu! and streaming.
 ### -Rafis 2018-03-26 HDDT AI Upscale
 
 <!-- Skin preview -->
-![Preview -Rafis 2018-03-26 HDDT AI Upscale](images/-Rafis 2018-03-26 HDDT AI Upscale.jpg)
+![Preview -Rafis 2018-03-26 HDDT AI Upscale](images/-Rafis-2018-03-26-HDDT-AI-Upscale.jpg)
 
 **Download:** [-Rafis 2018-03-26 HDDT AI Upscale(.osk)](https://drive.google.com/uc?export=download&id=1l3lJNeuSxJZKLHg1mGrVBHaQC0LtRKlF)
 ---
 ### Rafis 2018-03-26 HDDT
 
 <!-- Skin preview -->
-![Preview Rafis 2018-03-26 HDDT](images/Rafis 2018-03-26 HDDT.jpg)
+![Preview Rafis 2018-03-26 HDDT](images/Rafis-2018-03-26-HDDT.jpg)
 
 **Download:** [-Rafis 2018-03-26 HDDT(.osk)](https://drive.google.com/uc?export=download&id=1DZHP2x-r8rAxfM2dW2l12WYCmi1ppp0H)
 
@@ -271,7 +271,7 @@ Here you can find the skins I use while playing osu! and streaming.
 ### rafis podkrecony (ninerik edit 2)
 
 <!-- Skin preview -->
-![Preview rafis podkrecony (ninerik edit 2)](images/rafis podkrecony (ninerik edit 2).jpg)
+![Preview rafis podkrecony (ninerik edit 2)](images/rafis-podkrecony-ninerik-edit-2.jpg)
 
 **Download:** [-rafis podkrecony (ninerik edit 2)(.osk)](https://drive.google.com/uc?export=download&id=1JdCgOCjndVVM5jo_XDYXd6-mhX5NZhJY)
 
@@ -279,7 +279,7 @@ Here you can find the skins I use while playing osu! and streaming.
 ### rafis podkrecony
 
 <!-- Skin preview -->
-![Previewrafis podkrecony](images/rafis podkrecony.jpg)
+![Previewrafis podkrecony](images/rafis-podkrecony.jpg)
 
 **Download:** [-rafis podkrecony(.osk)](https://drive.google.com/uc?export=download&id=1q9ozCztDTNXaQ20YxwIoxezM_41xypHq)
 
@@ -287,7 +287,7 @@ Here you can find the skins I use while playing osu! and streaming.
 ### -Rafis TS (hirata edit)
 
 <!-- Skin preview -->
-![Preview -Rafis TS (hirata edit)](images/-Rafis TS (hirata edit).jpg)
+![Preview -Rafis TS (hirata edit)](images/-Rafis-TS-hirata-edit.jpg)
 
 **Download:** [-Rafis TS (hirata edit)(.osk)](https://drive.google.com/uc?export=download&id=1FRGLa0VhpokVmETEK3jW1M0NmZ4vgIZE)
 
@@ -295,14 +295,14 @@ Here you can find the skins I use while playing osu! and streaming.
 ### Sytho Alfie 1.25
 
 <!-- Skin preview -->
-![Preview Sytho Alfie 1.25](images/Sytho Alfie 1.25.jpg)
+![Preview Sytho Alfie 1.25](images/Sytho-Alfie-1.25.jpg)
 
 **Download:** [-Sytho Alfie 1.25(.osk)](https://drive.google.com/uc?export=download&id=15rRARoZ5Ebe5dr5XR1oJqs14cksup8_8)
 ---
 ### Sytho alfie ver2.2
 
 <!-- Skin preview -->
-![Preview Sytho alfie ver2.2](images/Sytho alfie ver2.2.jpg)
+![Preview Sytho alfie ver2.2](images/Sytho-alfie-ver2.2.jpg)
 
 **Download:** [-Sytho alfie ver2.2(.osk)](https://drive.google.com/uc?export=download&id=161agloS_UsfqQOV1GwMSRd7cVQZ0ufpN)
 
@@ -310,7 +310,7 @@ Here you can find the skins I use while playing osu! and streaming.
 ### -Vaxei 2023
 
 <!-- Skin preview -->
-![Preview -Vaxei 2023](images/-Vaxei 2023.jpg)
+![Preview -Vaxei 2023](images/-Vaxei-2023.jpg)
 
 **Download:** [-Vaxei 2023(.osk)](https://drive.google.com/uc?export=download&id=1qmt5NPRvmAB8YazYZRKDLGk4XyshV9Ra)
 
@@ -318,7 +318,7 @@ Here you can find the skins I use while playing osu! and streaming.
 ### vv_idke_trail
 
 <!-- Skin preview -->
-![Preview vv_idke_trail](images/vv_idke_trail.jpg)
+![Preview vv_idke_trail](images/vv-idke-trail.jpg)
 
 **Download:** [-vv_idke_trail(.osk)](https://drive.google.com/uc?export=download&id=1TWorD8JJtLT0KsknaqCXej3K5u3oGYIe)
 
@@ -334,7 +334,7 @@ Here you can find the skins I use while playing osu! and streaming.
 ### tsukasa hyeok
 
 <!-- Skin preview -->
-![Preview tsukasa hyeok](images/tsukasa hyeok.jpg)
+![Preview tsukasa hyeok](images/tsukasa-hyeok.jpg)
 
 **Download:** [-tsukasa hyeok (kurumiw, Any_Curve)(.osk)](https://drive.google.com/uc?export=download&id=1zekAJzuTwfFYeUSd_W5va8IDg8dmPdBx)
 
@@ -342,7 +342,7 @@ Here you can find the skins I use while playing osu! and streaming.
 ### -Hyeok2044 [hyeok2044]
 
 <!-- Skin preview -->
-![Preview-Hyeok2044 [hyeok2044]](images/-Hyeok2044 [hyeok2044].jpg)
+![Preview-Hyeok2044 [hyeok2044]](images/Hyeok2044-hyeok2044.jpg)
 
 **Download:** [-Hyeok2044 [hyeok2044] (.osk)](https://drive.google.com/uc?export=download&id=1kLx6XzlhZq1X5U8J13dAnKfk-m3nc5i4)
 
@@ -350,7 +350,7 @@ Here you can find the skins I use while playing osu! and streaming.
 ### Prawilosc v.997 [somax dt]
 
 <!-- Skin preview -->
-![Preview Prawilosc v.997 [somax dt]](images/Prawilosc v.997 [somax dt].jpg)
+![Preview Prawilosc v.997 [somax dt]](images/Prawilosc-v.997-somax-dt.jpg)
 
 **Download:** [Prawilosc v.997 [somax dt] (DDK RPK)(.osk)](https://drive.google.com/uc?export=download&id=1Funi1B16DtBrbUBWYfX5tl8mI0ojy1YC)
 
