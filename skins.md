@@ -41,7 +41,7 @@ Here you can find the skins I use while playing osu! and streaming.
 ### 『Kaoshii』 学☆王 -THE ROYAL SEVEN STARS-(NM)
 
 <!-- Skin preview -->
-![Preview『Kaoshii』 学☆王 -THE ROYAL SEVEN STARS-(NM)](images/Kaoshii-THE ROYAL SEVEN STARS-NM.jpg)
+![Preview『Kaoshii』 学☆王 -THE ROYAL SEVEN STARS-(NM)](images/Kaoshii-THE-ROYAL-SEVEN-STARS-NM.jpg)
 
 **Download:** [-『Kaoshii』 学☆王 -THE ROYAL SEVEN STARS-(NM)(.osk)](https://drive.google.com/uc?export=download&id=1rF-BmoHvmHI3T0Zfm0LtZL7S04TgQV5S)
 
